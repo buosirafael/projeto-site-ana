@@ -1,0 +1,5 @@
+# GitHub Pages: publica só as páginas do site.
+# Material de trabalho e diretrizes internas ficam no repositório, mas não no ar.
+exclude:
+  - site-hectares-base
+  - CLAUDE.md
