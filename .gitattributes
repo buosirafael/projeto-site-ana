@@ -1,0 +1,2 @@
+# A CSP libera os scripts inline por hash: CRLF mudaria o hash e bloquearia o script
+*.html text eol=lf
