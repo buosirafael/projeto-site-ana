@@ -8,3 +8,6 @@ credentials*.json
 
 # Conexao da StayCloud (contem token)
 .staycloud/
+
+# Anotacoes internas: o repositorio e publico
+Próximas Etapas.md
